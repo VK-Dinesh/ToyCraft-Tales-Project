@@ -19,7 +19,7 @@ This project analyzes toy manufacturer data using MySQL, Tableau, and Flask.
 https://www.kaggle.com/datasets/thedevastator/toy-manufacturers-in-us-states
 
 ## Tableau Link
-(Paste your Tableau Public link here)
+(https://public.tableau.com/views/ToyCraftTalesTableausVisionintoToyManufacturerData_17708993260570/ToyCraftTalesTableausVisionintoToyManufacturerData?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ## How to Run Flask App
 1. Install Flask
